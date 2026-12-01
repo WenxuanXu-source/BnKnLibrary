@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wenxuan Xu's Library</title>
+  <meta name="description" content="The personal catalogue of Wenxuan Xu: books, articles and papers, with citations, categories and links to reading notes.">
+  <meta name="author" content="Wenxuan Xu">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0a0a0c" data-dynamic>
+  <link rel="canonical" href="https://library.wenxuanxu.uk/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wenxuan Xu's Library">
+  <meta property="og:title" content="Wenxuan Xu's Library">
+  <meta property="og:description" content="A personal citation catalogue of books, articles and papers.">
+  <meta property="og:url" content="https://library.wenxuanxu.uk/">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+  <link rel="preload" href="assets/css/library.css" as="style">
+  <link rel="stylesheet" href="assets/css/library.css">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('wxl-theme');
+        var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (error) {}
+    })();
+  </script>
+  <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Wenxuan Xu's Library",
+    "url": "https://library.wenxuanxu.uk/",
+    "description": "A personal citation catalogue of books, articles and papers.",
+    "author": {
+      "@type": "Person",
+      "name": "Wenxuan Xu",
+      "url": "https://www.wenxuanxu.uk/"
+    },
+    "isPartOf": { "@type": "WebSite", "name": "Wenxuan Xu", "url": "https://www.wenxuanxu.uk/" }
+  }</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至書目</a>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="Wenxuan Xu's Library 首頁">
+        <img class="brand-icon" src="assets/favicon/apple-touch-icon.png" alt="" width="40" height="40">
+        <span class="brand-text">
+          <span class="brand-name">Wenxuan Xu's Library</span>
+          <span class="brand-domain">library.wenxuanxu.uk</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="主要導覽">
+        <a href="#catalogue" class="is-active">Catalogue</a>
+        <a href="#about">About</a>
+        <a href="https://notes.wenxuanxu.uk/" target="_blank" rel="noopener">Notes <span aria-hidden="true">↗</span></a>
+        <a href="https://www.wenxuanxu.uk/" target="_blank" rel="noopener">Main site <span aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="header-controls">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="切換主題" title="切換主題">
+          <svg class="theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"></path></svg>
+          <svg class="theme-icon-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"></path></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="site-title">
+      <div class="plaque" id="site-title">
+        <span class="plaque-corner plaque-corner--tl" aria-hidden="true"></span>
+        <span class="plaque-corner plaque-corner--tr" aria-hidden="true"></span>
+        <span class="plaque-corner plaque-corner--bl" aria-hidden="true"></span>
+        <span class="plaque-corner plaque-corner--br" aria-hidden="true"></span>
+        <img class="plaque-icon" src="assets/favicon/apple-touch-icon.png" alt="Wenxuan Xu" width="64" height="64">
+        <span class="plaque-line-one">Wenxuan Xu's Library</span>
+        <span class="plaque-line-two">library.wenxuanxu.uk</span>
+      </div>
+      <p class="hero-intro">書籍、論文與篇章的私人書目。每一條記錄保存完整的 citation，按類別整理；閱讀札記與評論另在 <a href="https://notes.wenxuanxu.uk/" target="_blank" rel="noopener">Notes</a> 展示。</p>
+      <div class="hero-stats" aria-label="書目統計">
+        <div><strong id="stat-total">—</strong><span>Citations</span></div>
+        <div><strong id="stat-books">—</strong><span>Books</span></div>
+        <div><strong id="stat-papers">—</strong><span>Papers</span></div>
+        <div><strong id="stat-categories">—</strong><span>Categories</span></div>
+      </div>
+    </section>
+
+    <section class="catalogue" id="catalogue" aria-labelledby="catalogue-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">The catalogue</p>
+          <h2 id="catalogue-title">全部書目</h2>
+        </div>
+        <p class="section-hint">點擊任一記錄，查看完整 citation 與出版資訊。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="type-tabs" role="tablist" aria-label="文獻類型">
+          <button class="tab is-active" type="button" role="tab" data-type="all" aria-selected="true">全部</button>
+          <button class="tab" type="button" role="tab" data-type="books" aria-selected="false">書籍</button>
+          <button class="tab" type="button" role="tab" data-type="papers" aria-selected="false">論文</button>
+          <button class="tab" type="button" role="tab" data-type="other" aria-selected="false">其他</button>
+        </div>
+        <div class="toolbar-fields">
+          <label class="search-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            <input id="search" type="search" placeholder="搜尋標題、作者、期刊、DOI…" autocomplete="off">
+          </label>
+          <label class="select-field">
+            <span class="sr-only">類別</span>
+            <select id="category-filter"><option value="all">全部類別</option></select>
+          </label>
+          <label class="select-field">
+            <span class="sr-only">排序</span>
+            <select id="sort">
+              <option value="updated">最近更新</option>
+              <option value="title">標題</option>
+              <option value="year">年份</option>
+              <option value="author">作者</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <p class="result-count" id="result-count" aria-live="polite">載入書目…</p>
+      <div class="cite-grid" id="cite-grid"></div>
+      <p class="empty" id="empty" hidden>沒有符合條件的書目。</p>
+      <div class="load-more" id="load-more-wrap" hidden>
+        <button class="btn" type="button" id="load-more">載入更多</button>
+        <span id="load-note"></span>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about-card">
+        <p class="eyebrow">About this library</p>
+        <h2 id="about-title">一份可引用的私人書目</h2>
+        <p>Library 收錄我全部書籍與論文的書目資料。資料由 <a href="https://control.wenxuanxu.uk/" target="_blank" rel="noopener">Control</a> 維護，經 GitHub 同步至此；<a href="https://museion.wenxuanxu.uk/" target="_blank" rel="noopener">Museion</a> 只選擇性展示其中一部分藏書。</p>
+        <p>書目中的分類、摘要與 citation 均在 Control 中編輯。閱讀札記與逐書評論不在本頁展示，統一發佈於 <a href="https://notes.wenxuanxu.uk/" target="_blank" rel="noopener">notes.wenxuanxu.uk</a>。</p>
+        <div class="about-links">
+          <a href="https://www.wenxuanxu.uk/" target="_blank" rel="noopener">主網站 <span aria-hidden="true">↗</span></a>
+          <a href="https://museion.wenxuanxu.uk/" target="_blank" rel="noopener">Museion <span aria-hidden="true">↗</span></a>
+          <a href="https://notes.wenxuanxu.uk/" target="_blank" rel="noopener">Notes <span aria-hidden="true">↗</span></a>
+          <a href="https://archive.wenxuanxu.uk/" target="_blank" rel="noopener">Archive <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Wenxuan Xu's Library</span>
+    <span>書目、citation 與分類</span>
+    <span>© <span id="footer-year"></span> Wenxuan Xu</span>
+  </footer>
+
+  <div id="modal-root" class="modal-root" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="noscript">此頁需要 JavaScript 才能載入書目。</p></noscript>
+
+  <script type="module" src="assets/js/library.js"></script>
+</body>
+</html>
