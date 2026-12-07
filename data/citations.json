@@ -256,7 +256,15 @@
       "archiveId": "",
       "archiveUrl": "",
       "coverUrl": "",
-      "comments": [],
+      "comments": [
+        {
+          "id": "cmt-mxcvkrxb-m1zs",
+          "author": "Wenxuan Xu",
+          "body": "Late antiquity的又一部論文集，應該讀一讀。",
+          "createdAt": "2026-12-07T06:14:18.719Z",
+          "updatedAt": "2026-12-07T06:14:18.719Z"
+        }
+      ],
       "museion": {
         "published": false,
         "bookId": "",
@@ -265,7 +273,7 @@
       },
       "sourceFile": "BnKnNews 存目",
       "createdAt": "2026-12-07T06:09:38.620Z",
-      "updatedAt": "2026-12-07T06:09:38.620Z"
+      "updatedAt": "2026-12-07T06:14:18.719Z"
     },
     {
       "id": "cite-mxcv6068-nz7f",
