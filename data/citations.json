@@ -258,7 +258,15 @@
       "archiveId": "",
       "archiveUrl": "",
       "coverUrl": "",
-      "comments": [],
+      "comments": [
+        {
+          "id": "cmt-mxddg132-51mf",
+          "author": "Wenxuan Xu",
+          "body": "近年來對中共政權對穆斯林的政策研究非常多，想來也是為時而作的文章。",
+          "createdAt": "2026-12-07T14:34:30.398Z",
+          "updatedAt": "2026-12-07T14:34:30.398Z"
+        }
+      ],
       "museion": {
         "published": false,
         "bookId": "",
@@ -267,7 +275,7 @@
       },
       "sourceFile": "BnKnNews 存目",
       "createdAt": "2026-12-07T14:33:09.784Z",
-      "updatedAt": "2026-12-07T14:33:10.168Z"
+      "updatedAt": "2026-12-07T14:34:30.398Z"
     },
     {
       "id": "cite-mxddcjf1-ztnr",
