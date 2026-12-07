@@ -258,7 +258,15 @@
       "archiveId": "",
       "archiveUrl": "",
       "coverUrl": "",
-      "comments": [],
+      "comments": [
+        {
+          "id": "cmt-mxddb96s-sfwo",
+          "author": "Wenxuan Xu",
+          "body": "薩福婚禮詩的分類研究。",
+          "createdAt": "2026-12-07T14:30:47.620Z",
+          "updatedAt": "2026-12-07T14:30:47.620Z"
+        }
+      ],
       "museion": {
         "published": false,
         "bookId": "",
@@ -267,7 +275,7 @@
       },
       "sourceFile": "BnKnNews 存目",
       "createdAt": "2026-12-07T14:30:20.775Z",
-      "updatedAt": "2026-12-07T14:30:21.081Z"
+      "updatedAt": "2026-12-07T14:30:47.620Z"
     },
     {
       "id": "cite-mxdd5iee-7z22",
