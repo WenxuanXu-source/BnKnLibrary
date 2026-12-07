@@ -227,6 +227,47 @@
   ],
   "citations": [
     {
+      "id": "cite-mxd1f6rq-14o7",
+      "type": "article",
+      "title": "Time, tense, and genre in ancient Greek literature",
+      "subtitle": "",
+      "authors": [],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Bryn Mawr Classical Review",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.11.30",
+      "abstract": "",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-07T08:57:55.718Z",
+      "updatedAt": "2026-12-07T08:57:55.718Z"
+    },
+    {
       "id": "cite-mxcverss-pqkj",
       "type": "article",
       "title": "Magic, charisma and violence in late antiquity: essays in religion",
