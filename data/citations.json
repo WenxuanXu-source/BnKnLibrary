@@ -227,6 +227,49 @@
   ],
   "citations": [
     {
+      "id": "cite-mxcteav2-is6k",
+      "type": "article",
+      "title": "The Early Chinese Lyric “I”: Between Poetics and Hermeneutics",
+      "subtitle": "",
+      "authors": [
+        "Zhuming Yao"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2025",
+      "publisher": "",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Asia Major",
+      "volume": "38",
+      "issue": "1",
+      "pages": "",
+      "doi": "",
+      "url": "https://www1.ihp.sinica.edu.tw/Publications/AsiaMajor/1203/Article/944",
+      "abstract": "Many Shijing 詩經 poems feature a lyric “I” — a first-person voice speaking about intense emotions. Yet, to whom those voices belong has never been clear. Two millennia of commentarial writings leave the modern reader with a variety of readings, each plausible on its own but none more reasoned than the others. This hermeneutic impasse, I argue, results from an interpretive practice that inscribes meaning to, rather than recovers the meaning of, the lyric “I.” And the inscription is made not through indisputable philological inquiries but free, sometimes idiosyncratic, imaginations of what constitutes a Shi poetics. Such poetic claims disguised as hermeneutic solutions have roots in the “I” as deictic-subject-position. Such positioning helps to generate a group of “type-voices” that were inhabited by readers and writers alike. In the broader history of Chinese lyric poetry, type-voices were what gave birth to lyric poets. But no lyric poet in this early phase, I also show, managed to escape the enthrallment of the common types.",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-07T05:13:17.438Z",
+      "updatedAt": "2026-12-07T05:13:17.438Z"
+    },
+    {
       "id": "cite-mxctbgdb-76vi",
       "type": "article",
       "title": "Western Zhou Sage–Ruler Discourse in Late Scriptures (shu): From Ritual Continuity to Textual Continuity",
