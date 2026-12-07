@@ -795,6 +795,46 @@ html[lang="zh-Hant"] .citation-box { font-family: var(--font-cjk); }
   color: var(--muted);
 }
 
+.cite-top-right { display: inline-flex; align-items: center; gap: 0.45rem; }
+.comment-chip {
+  padding: 0.06rem 0.5rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-2);
+  font-size: 0.64rem;
+  letter-spacing: 0.06em;
+}
+
+.detail-comments {
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line);
+}
+.detail-count {
+  display: inline-block;
+  margin-left: 0.3rem;
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-2);
+  font-size: 0.68rem;
+}
+.detail-comment {
+  margin: 0 0 0.75rem;
+  padding: 0.7rem 0.85rem;
+  background: var(--bg-2);
+  border-left: 2px solid var(--accent-2);
+}
+.detail-comment-meta {
+  margin: 0 0 0.3rem !important;
+  font-family: var(--font-mono);
+  font-size: 0.62rem !important;
+  letter-spacing: 0.08em;
+  color: var(--faint) !important;
+}
+.detail-comment-body { margin: 0 !important; font-size: 0.9rem; line-height: 1.75; color: var(--text); }
+.detail-comment-link { color: var(--accent-2); font-size: 0.8rem; text-decoration: none; }
+.detail-comment-link:hover { text-decoration: underline; }
+
 .notes-callout {
   display: flex;
   flex-wrap: wrap;

@@ -372,6 +372,22 @@ function appendChunk() {
   loadNote.textContent = total ? `${showing.toLocaleString('en-GB')} / ${total.toLocaleString('en-GB')}` : '';
 }
 
+function citeComments(citation) {
+  return asArray(citation.comments)
+    .map((comment) => ({
+      author: String(comment?.author || 'Wenxuan Xu'),
+      body: String(comment?.body || '').trim(),
+      createdAt: comment?.updatedAt || comment?.createdAt || '',
+    }))
+    .filter((comment) => comment.body);
+}
+
+function commentDate(value) {
+  const date = new Date(value);
+  if (!value || Number.isNaN(date.getTime())) return '';
+  return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
+}
+
 function renderCard(citation) {
   const card = document.createElement('article');
   card.className = 'cite-card';
@@ -383,10 +399,14 @@ function renderCard(citation) {
   const visible = names.slice(0, 3);
   const extra = names.length - visible.length;
   const authors = authorText(citation);
+  const commentCount = citeComments(citation).length;
   card.innerHTML = `
     <div class="cite-card-top">
       <span class="type-chip">${escapeHtml(typeLabel(citation.type))}</span>
-      ${yearOf(citation) ? `<span class="cite-year">${escapeHtml(yearOf(citation))}</span>` : ''}
+      <span class="cite-top-right">
+        ${commentCount ? `<span class="comment-chip">評論 ${commentCount}</span>` : ''}
+        ${yearOf(citation) ? `<span class="cite-year">${escapeHtml(yearOf(citation))}</span>` : ''}
+      </span>
     </div>
     <h3 class="cite-title">${escapeHtml(citation.title)}</h3>
     ${authors ? `<p class="cite-authors">${escapeHtml(authors)}</p>` : ''}
@@ -426,6 +446,7 @@ function openDetail(id, { updateUrl = true } = {}) {
     citation.issue ? `no. ${citation.issue}` : '',
   ].filter(Boolean).join(', ');
   const notesHref = `${NOTES_URL}?citation=${encodeURIComponent(citation.id)}#comments`;
+  const comments = citeComments(citation);
 
   const links = [];
   const citeUrl = safeUrl(citation.url);
@@ -469,8 +490,17 @@ function openDetail(id, { updateUrl = true } = {}) {
         ${citation.abstract ? `<div class="detail-section"><h3>摘要</h3><p>${escapeHtml(citation.abstract)}</p></div>` : ''}
         ${keywords.length ? `<div class="detail-section"><h3>關鍵詞</h3><div class="detail-chips">${keywords.map((keyword) => `<span class="tag">${escapeHtml(keyword)}</span>`).join('')}</div></div>` : ''}
         ${names.length ? `<div class="detail-section"><h3>類別</h3><div class="detail-chips">${names.map((name) => `<span class="tag">${escapeHtml(name)}</span>`).join('')}</div></div>` : ''}
+        ${comments.length ? `<div class="detail-section detail-comments">
+          <h3>評論 <span class="detail-count">${comments.length}</span></h3>
+          ${comments.map((comment) => `
+            <article class="detail-comment">
+              <p class="detail-comment-meta">${escapeHtml(comment.author)}${commentDate(comment.createdAt) ? ` · ${escapeHtml(commentDate(comment.createdAt))}` : ''}</p>
+              <p class="detail-comment-body">${escapeHtml(comment.body).replace(/\n/g, '<br>')}</p>
+            </article>`).join('')}
+          <a class="detail-comment-link" href="${notesHref}">在 Notes 閱讀與留言 <span aria-hidden="true">↗</span></a>
+        </div>` : ''}
         <div class="notes-callout">
-          <span>閱讀札記與評論不在本頁展示，統一發佈於 Notes。</span>
+          <span>${comments.length ? `本條已有 ${comments.length} 條評論，與 Notes 雙向同步。` : '閱讀札記與評論不在本頁展示，統一發佈於 Notes。'}</span>
           <a href="${notesHref}">前往 Notes <span aria-hidden="true">↗</span></a>
         </div>
       </div>

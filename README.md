@@ -39,9 +39,10 @@ through the GitHub Contents API. Do not hand-edit it unless you also keep
 }
 ```
 
-The public page never renders `comments` or `notes`. Comments are published by
-the separate notes site (<https://notes.wenxuanxu.uk/>). The `museion` object
-records which shelf book, if any, mirrors the citation.
+The public page renders each citation's `comments` inside the detail modal
+(with a count chip on the card). Notes still live only in the Notes site; both
+sites read the same `comments[]` arrays, so a comment is visible in both places.
+The `museion` object records which shelf book, if any, mirrors the citation.
 
 `data/citations.json` was initially seeded from
 `BnKnMuseion/data/library.json`; `scripts/migrate-from-museion.ps1` documents
