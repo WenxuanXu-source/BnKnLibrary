@@ -258,7 +258,15 @@
       "archiveId": "",
       "archiveUrl": "",
       "coverUrl": "",
-      "comments": [],
+      "comments": [
+        {
+          "id": "cmt-mxdd3apt-pq7l",
+          "author": "Wenxuan Xu",
+          "body": "借助文本互證與譜系法的史料批判，可以參考其方法。",
+          "createdAt": "2026-12-07T14:24:36.353Z",
+          "updatedAt": "2026-12-07T14:24:36.353Z"
+        }
+      ],
       "museion": {
         "published": false,
         "bookId": "",
@@ -267,7 +275,7 @@
       },
       "sourceFile": "BnKnNews 存目",
       "createdAt": "2026-12-07T14:22:59.301Z",
-      "updatedAt": "2026-12-07T14:22:59.722Z"
+      "updatedAt": "2026-12-07T14:24:36.353Z"
     },
     {
       "id": "cite-mxd1ff93-qwri",
