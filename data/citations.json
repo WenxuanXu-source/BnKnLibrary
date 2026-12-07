@@ -227,6 +227,49 @@
   ],
   "citations": [
     {
+      "id": "cite-mxctgyi3-wnc5",
+      "type": "article",
+      "title": "Chancellors of State and the Concept “State” in Excavated Inscriptions of the Warring States Period",
+      "subtitle": "",
+      "authors": [
+        "Maria Khayutina"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2025",
+      "publisher": "",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Asia Major",
+      "volume": "38",
+      "issue": "2",
+      "pages": "",
+      "doi": "",
+      "url": "https://www1.ihp.sinica.edu.tw/Publications/AsiaMajor/1203/Article/951",
+      "abstract": "This article reexamines the history of the title xiangbang 相邦 (“Chancellor of State”) and the meaning of bang 邦 (“state”) in Warring States bronze inscriptions. By comparing transmitted historiography with excavated inscriptions on weapons, measuring devices, vessels, and other objects, it demonstrates that xiangbang, rather than xiangguo 相國 or simply xiang 相, was the contemporaneous designation of the highest nonhereditary administrative office. Inscriptions mentioning Chancellors of State and such institutions as the State Arsenal ( bang ku 邦庫) and the state supervisor of robbers ( bang sikou 邦司寇) point to the growing importance of the state as an actor in that epoch’s political economy. Further inscriptions reflect ongoing institutionalization, territorialization, and even personification of the state ( bang ). Excavated inscriptions and manuscripts demonstrate that before the Han tabooing of bang , the concepts bang and guo 國 coexisted in the preimperial political vocabulary but were semantically distinct.",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-07T05:15:21.387Z",
+      "updatedAt": "2026-12-07T05:15:21.387Z"
+    },
+    {
       "id": "cite-mxctfc15-qg7a",
       "type": "article",
       "title": "The Shuowen jiezi Lexicon: Between Character Books and Rhyme Books",
