@@ -227,6 +227,49 @@
   ],
   "citations": [
     {
+      "id": "cite-mxcthfsx-yuz7",
+      "type": "article",
+      "title": "From Aggregation to Architecture: A Digital Analysis of Zhouli 周禮 as Framed by Mid-to-Late-Western Han Writings",
+      "subtitle": "",
+      "authors": [
+        "Meihui Liu"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2025",
+      "publisher": "",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Asia Major",
+      "volume": "38",
+      "issue": "2",
+      "pages": "",
+      "doi": "",
+      "url": "https://www1.ihp.sinica.edu.tw/Publications/AsiaMajor/1203/Article/949",
+      "abstract": "The Zhouli text has remained one of the most enigmatic yet important Chinese written works since its late-Western Han emergence. This study, instead of devoting attention to dating its individual components, basically analyzes it as a meticulously structured whole with remarkable internal coherence. Utilizing digital tools, I reveal its intricate combination of dichotomous and trichotomous frameworks, cross-referencing mechanisms, and use of repetition to create a tightly interwoven textual network. Zhouli presents an unprecedented degree of architectural design, making it probably one of the first Chinese works that can be called a \"book.\" I argue that this sophistication points to compilation in the mid-to-late-Western Han, when written culture had matured enough to support such an ambitious textual design. Further-more, I contextualize it within the intellectual and political milieu of emperors Yuan and Cheng, a period marked by administrative and ritual reforms and the increasing integration of binary and ternary systems in philosophical thought. While Wang Mang and Liu Xin later appropriated Zhouli themes for their political agendas, I argue that the text is unlikely to have been their fabrication.",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-07T05:15:43.809Z",
+      "updatedAt": "2026-12-07T05:15:43.809Z"
+    },
+    {
       "id": "cite-mxctgyi3-wnc5",
       "type": "article",
       "title": "Chancellors of State and the Concept “State” in Excavated Inscriptions of the Warring States Period",
