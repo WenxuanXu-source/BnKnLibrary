@@ -227,6 +227,47 @@
   ],
   "citations": [
     {
+      "id": "cite-mxcv6068-nz7f",
+      "type": "article",
+      "title": "Books received November 2026",
+      "subtitle": "",
+      "authors": [],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Bryn Mawr Classical Review",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "",
+      "url": "https://bmcr.brynmawr.edu/2026/2026.12.01",
+      "abstract": "",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-07T06:02:49.568Z",
+      "updatedAt": "2026-12-07T06:02:49.568Z"
+    },
+    {
       "id": "cite-mxcthfsx-yuz7",
       "type": "article",
       "title": "From Aggregation to Architecture: A Digital Analysis of Zhouli 周禮 as Framed by Mid-to-Late-Western Han Writings",
