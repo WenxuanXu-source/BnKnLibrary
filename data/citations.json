@@ -258,7 +258,15 @@
       "archiveId": "",
       "archiveUrl": "",
       "coverUrl": "",
-      "comments": [],
+      "comments": [
+        {
+          "id": "cmt-mxdd8uo8-a2sj",
+          "author": "Wenxuan Xu",
+          "body": "對亞里士多德《形而上學》12.9節的辨僞，並討論可能的文本錯置問題，向來涉及亞里士多德著作片段化流傳與成書過程中的不穩定性。當然這篇文章的學術方法是基於表意與邏輯，寫本學證據不顯，恐怕推測成分較大。",
+          "createdAt": "2026-12-07T14:28:55.496Z",
+          "updatedAt": "2026-12-07T14:28:55.496Z"
+        }
+      ],
       "museion": {
         "published": false,
         "bookId": "",
@@ -267,7 +275,7 @@
       },
       "sourceFile": "BnKnNews 存目",
       "createdAt": "2026-12-07T14:26:19.622Z",
-      "updatedAt": "2026-12-07T14:26:19.955Z"
+      "updatedAt": "2026-12-07T14:28:55.496Z"
     },
     {
       "id": "cite-mxdd17tx-txob",
