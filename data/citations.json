@@ -227,6 +227,49 @@
   ],
   "citations": [
     {
+      "id": "cite-mxctfc15-qg7a",
+      "type": "article",
+      "title": "The Shuowen jiezi Lexicon: Between Character Books and Rhyme Books",
+      "subtitle": "",
+      "authors": [
+        "Qiran Jin"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2025",
+      "publisher": "",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Asia Major",
+      "volume": "38",
+      "issue": "2",
+      "pages": "",
+      "doi": "",
+      "url": "https://www1.ihp.sinica.edu.tw/Publications/AsiaMajor/1203/Article/950",
+      "abstract": "This paper examines the phenomenon of genre transformation in the history of Chinese lexicography, with a particular focus on the early lexicon Shuowen jiezi 說文解字 (100 ad) and the later Shuowen jiezi wuyin yunpu 說文解字五音韻譜 (1178–1181 ad). The latter may be explained as an attempt based on medieval phonology to reorganize the information system of the former in order to facilitate its use. By comparing the two lexica, together with other rhyme books, this paper reconfirms that Shuowen jiezi wuyin yunpu adopts the fanqie 反切 notations and the phonological system of Xu Xuan’s 徐鉉 (917–992) Shuowen jiezi and rearranges its entries accordingly, yielding an order sometimes similar to that of Xu Kai’s 徐鍇 (920–974) Shuowen jiezi zhuan yunpu 說文解字篆韻譜, but distinct from two other works — Jiyun 集韻 (1037–1039) and Leipian 類篇 (1039–1066). Building on this comparison, this article develops a theoretical framework for phonologization and examines how competing models of phonologization influenced one another, thereby shaping and reshaping the trajectory of philological scholarship in the late-imperial period.",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-07T05:14:05.609Z",
+      "updatedAt": "2026-12-07T05:14:05.609Z"
+    },
+    {
       "id": "cite-mxcteav2-is6k",
       "type": "article",
       "title": "The Early Chinese Lyric “I”: Between Poetics and Hermeneutics",
