@@ -227,6 +227,49 @@
   ],
   "citations": [
     {
+      "id": "cite-mxena6i0-wfkv",
+      "type": "article",
+      "title": "Contribution à l’épigraphie et à l’histoire de la Béotie hellénistique: De la destruction de Thèbes à la bataille de Pydna",
+      "subtitle": "",
+      "authors": [
+        "Thierry Lucas"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "University of Chicago Press",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "American Journal of Archaeology",
+      "volume": "130",
+      "issue": "4",
+      "pages": "",
+      "doi": "10.1086/742797",
+      "url": "https://doi.org/10.1086/742797",
+      "abstract": "",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-08T11:57:39.816Z",
+      "updatedAt": "2026-12-08T11:57:39.939Z"
+    },
+    {
       "id": "cite-mxen9hab-f15l",
       "type": "article",
       "title": "Death and Burial Within the Ancient Levant (4500–550 BCE): Challenging the Normative",
