@@ -258,7 +258,15 @@
       "archiveId": "",
       "archiveUrl": "",
       "coverUrl": "",
-      "comments": [],
+      "comments": [
+        {
+          "id": "cmt-mxe5wc4l-91id",
+          "author": "Wenxuan Xu",
+          "body": "有關二十世紀早期基什城遺址考古的學術史。",
+          "createdAt": "2026-12-08T03:51:00.453Z",
+          "updatedAt": "2026-12-08T03:51:00.453Z"
+        }
+      ],
       "museion": {
         "published": false,
         "bookId": "",
@@ -267,7 +275,7 @@
       },
       "sourceFile": "BnKnNews 存目",
       "createdAt": "2026-12-08T03:50:11.143Z",
-      "updatedAt": "2026-12-08T03:50:11.428Z"
+      "updatedAt": "2026-12-08T03:51:00.453Z"
     },
     {
       "id": "cite-mxddkxj2-7kyg",
