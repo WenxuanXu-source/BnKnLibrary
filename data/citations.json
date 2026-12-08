@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "categories": [
     {
       "id": "shelf-01",
@@ -226,6 +226,49 @@
     }
   ],
   "citations": [
+    {
+      "id": "cite-mxe5va2v-8fdl",
+      "type": "article",
+      "title": "THE FORGOTTEN WORKERS OF KISH: IRAQI ARCHAEOLOGICAL LABOUR IN EARLY 20 TH -CENTURY HILLAH",
+      "subtitle": "",
+      "authors": [
+        "Eleanor Robson"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "Cambridge University Press (CUP)",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Iraq",
+      "volume": "",
+      "issue": "",
+      "pages": "1-44",
+      "doi": "10.1017/irq.2026.10055",
+      "url": "https://doi.org/10.1017/irq.2026.10055",
+      "abstract": "In this article I explore the experience of excavation for Iraqi archaeological workers in the first decades of the twentieth century, using the site of Kish as a case study. I draw upon published and archival sources from the brief French-funded work at Kish in 1912 and the Oxford-Field Museum Expedition of 1923–33, situating them within an increasingly rich historiography of late Ottoman and Mandate Iraq. A key aim is simply to identify and acknowledge the central contribution of Iraqi labour to Assyriology and archaeology. But I also hope to contribute methodologically to the history of these disciplines in four interrelated ways. I foreground the structural violence embedded in labour relations between Western expedition leaders and Iraqi workers in colonial contexts, and their long-term repercussions. In particular, I reveal how archaeological labourers became the subjects of…",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-08T03:50:11.143Z",
+      "updatedAt": "2026-12-08T03:50:11.428Z"
+    },
     {
       "id": "cite-mxddkxj2-7kyg",
       "type": "article",
