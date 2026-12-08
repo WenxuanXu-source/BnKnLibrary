@@ -258,7 +258,15 @@
       "archiveId": "",
       "archiveUrl": "",
       "coverUrl": "",
-      "comments": [],
+      "comments": [
+        {
+          "id": "cmt-mxe62nv7-y7rd",
+          "author": "Wenxuan Xu",
+          "body": "現代文論解讀《變形記》，沒多大意義，《變形記》作者自己都不知道自己想表達這些觀點。",
+          "createdAt": "2026-12-08T03:55:55.603Z",
+          "updatedAt": "2026-12-08T03:55:55.603Z"
+        }
+      ],
       "museion": {
         "published": false,
         "bookId": "",
@@ -267,7 +275,7 @@
       },
       "sourceFile": "BnKnNews 存目",
       "createdAt": "2026-12-08T03:54:53.605Z",
-      "updatedAt": "2026-12-08T03:54:53.941Z"
+      "updatedAt": "2026-12-08T03:55:55.603Z"
     },
     {
       "id": "cite-mxe5ybly-vgbd",
