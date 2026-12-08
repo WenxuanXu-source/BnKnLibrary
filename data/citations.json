@@ -258,7 +258,15 @@
       "archiveId": "",
       "archiveUrl": "",
       "coverUrl": "",
-      "comments": [],
+      "comments": [
+        {
+          "id": "cmt-mxe5zr65-rjce",
+          "author": "Wenxuan Xu",
+          "body": "更大程度上是一種文學的賞析和主觀的偏向性描述。我認為意義不大。",
+          "createdAt": "2026-12-08T03:53:39.917Z",
+          "updatedAt": "2026-12-08T03:53:39.917Z"
+        }
+      ],
       "museion": {
         "published": false,
         "bookId": "",
@@ -267,7 +275,7 @@
       },
       "sourceFile": "BnKnNews 存目",
       "createdAt": "2026-12-08T03:52:33.094Z",
-      "updatedAt": "2026-12-08T03:52:33.380Z"
+      "updatedAt": "2026-12-08T03:53:39.917Z"
     },
     {
       "id": "cite-mxe5va2v-8fdl",
