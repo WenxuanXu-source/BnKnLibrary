@@ -227,6 +227,49 @@
   ],
   "citations": [
     {
+      "id": "cite-mxibb8bq-eqwt",
+      "type": "article",
+      "title": "Fortune-Telling Revisited",
+      "subtitle": "",
+      "authors": [
+        "Aino Hätinen"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "Walter de Gruyter GmbH",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Altorientalische Forschungen",
+      "volume": "53",
+      "issue": "2",
+      "pages": "210-233",
+      "doi": "10.1515/aofo-2026-3014",
+      "url": "https://doi.org/10.1515/aofo-2026-3014",
+      "abstract": "Abstract This article revisits the so-called ‘fortune-telling’ text (STT 73//) which is a collection of techniques for obtaining oracles, mainly about commonplace anxieties concerning health and success, by inducing dreams, shooting stars, and movements of an ox. The manuscripts of the text, its content, and its connections to oneiromancy, astrology and terrestrial omens are briefly discussed. Four new fragments from the Babylon Collection of the British Museum are published, showing that the techniques described in STT 73//, which plausibly reflect divinatory practices in daily life, are more widely represented in the cuneiform textual record than previously thought.",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-11T01:33:38.150Z",
+      "updatedAt": "2026-12-11T01:33:38.428Z"
+    },
+    {
       "id": "cite-mxib9ss3-rwqu",
       "type": "article",
       "title": "In Heaven at Evening II: Who Will Tell His Mother? (VS 2, 37)",
