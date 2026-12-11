@@ -227,6 +227,49 @@
   ],
   "citations": [
     {
+      "id": "cite-mxib7viv-paef",
+      "type": "article",
+      "title": "When You Wish Upon a (Shooting) Star: A Neo-Babylonian Tablet of Astrological Oracle Rituals at Yale",
+      "subtitle": "",
+      "authors": [
+        "Jon Beltz"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "Walter de Gruyter GmbH",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Altorientalische Forschungen",
+      "volume": "53",
+      "issue": "2",
+      "pages": "234-255",
+      "doi": "10.1515/aofo-2026-3012",
+      "url": "https://doi.org/10.1515/aofo-2026-3012",
+      "abstract": "Abstract The so-called fortune-telling texts (STT 73 and its parallels) are an understudied part of the ancient Mesopotamian cuneiform ritual text tradition. In particular, YBC 9863, first published by Hallo and Zbikowska in 1999, is not well-understood. This article gives an updated edition of YBC 9863, including a fragment joined to it after Hallo and Zbikowska’s edition. It also discusses the “simplified Sumerian” of the tablet’s incantations. It concludes with several comparisons to other cuneiform texts that seem to serve a similar social function as the fortune-telling texts and possible comparisons further afield with the Greek Magical Papyri.",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-11T01:31:01.591Z",
+      "updatedAt": "2026-12-11T01:31:01.696Z"
+    },
+    {
       "id": "cite-mxib7jj3-iyl1",
       "type": "article",
       "title": "Frontmatter",
