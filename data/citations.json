@@ -258,7 +258,15 @@
       "archiveId": "",
       "archiveUrl": "",
       "coverUrl": "",
-      "comments": [],
+      "comments": [
+        {
+          "id": "cmt-mxiay8hs-vffy",
+          "author": "Wenxuan Xu",
+          "body": "有關金口迪翁如何繼承柏拉圖。",
+          "createdAt": "2026-12-11T01:23:31.840Z",
+          "updatedAt": "2026-12-11T01:23:31.840Z"
+        }
+      ],
       "museion": {
         "published": false,
         "bookId": "",
@@ -267,7 +275,7 @@
       },
       "sourceFile": "BnKnNews 存目",
       "createdAt": "2026-12-11T01:22:50.983Z",
-      "updatedAt": "2026-12-11T01:22:51.258Z"
+      "updatedAt": "2026-12-11T01:23:31.840Z"
     },
     {
       "id": "cite-mxiawro6-ic5a",
