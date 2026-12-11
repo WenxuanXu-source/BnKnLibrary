@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "categories": [
     {
       "id": "shelf-01",
@@ -226,6 +226,52 @@
     }
   ],
   "citations": [
+    {
+      "id": "cite-mxiassd2-8j9u",
+      "type": "article",
+      "title": "LANDSCAPE ARCHAEOLOGY OF THE ERIDU REGION: DISCOVERING THE IRRIGATION SYSTEMS OF ANCIENT FARMS",
+      "subtitle": "",
+      "authors": [
+        "Louise Rayne",
+        "Michelle de Gruchy",
+        "Jaafar Jotheri",
+        "Raheem Abdan"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "Cambridge University Press (CUP)",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Iraq",
+      "volume": "",
+      "issue": "",
+      "pages": "1-20",
+      "doi": "10.1017/irq.2025.10037",
+      "url": "https://doi.org/10.1017/irq.2025.10037",
+      "abstract": "This paper presents the results of an interdisciplinary study of water management around the site of Eridu in southern Iraq, using remote sensing, field survey and scientific dating to investigate the chronology of irrigation technologies. Our area of interest (AOI) encompasses several crevasse splays and canals fanning out from the relict Euphrates close to Eridu. On satellite imagery, some channels appear to overlay others, representing a sequence of irrigation over time. These were mapped using high resolution satellite imagery including VISION-1 and imagery available via Google Earth. Fieldwork was then conducted in 2020, and samples were recovered from canals and the relict course of the Euphrates for AMS (Accelerator Mass Spectrometry) dating. The results span from the fifth to the second millennium B.C., and therefore are consistent with the occupation of Eridu, showing that the…",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-11T01:19:17.654Z",
+      "updatedAt": "2026-12-11T01:19:17.971Z"
+    },
     {
       "id": "cite-mxenapy7-8a7v",
       "type": "article",
