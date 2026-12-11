@@ -227,6 +227,49 @@
   ],
   "citations": [
     {
+      "id": "cite-mxibehkq-vnjx",
+      "type": "article",
+      "title": "Angry and Happy Livers: A Quantitative Approach to kabattu in a Neo-Assyrian Corpus",
+      "subtitle": "",
+      "authors": [
+        "Ellie Bennett"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "Walter de Gruyter GmbH",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Altorientalische Forschungen",
+      "volume": "53",
+      "issue": "2",
+      "pages": "155-172",
+      "doi": "10.1515/aofo-2026-3011",
+      "url": "https://doi.org/10.1515/aofo-2026-3011",
+      "abstract": "Abstract Recent years have seen a growing interest in the embodiment of emotions in ancient Near Eastern material. This article explores the emotions associated with the kabattu (‘liver’) in the Neo-Assyrian period through word co-occurrences, word co-occurrence networks, distributions of words according to text genre and time the text was written, as well as close reading of Akkadian texts. The results identify three emotions kabattu was used to express: royal anger in the face of betrayal; royal happiness at the defeat of rebels; and the happiness of those who benefitted from the restoration of temples or palaces. In addition, I highlight that the usage of kabattu to express emotions was most seen in the royal inscriptions, and there was a shift in the emotions kabattu was used to express over time.",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-11T01:36:10.106Z",
+      "updatedAt": "2026-12-11T01:36:10.208Z"
+    },
+    {
       "id": "cite-mxibe823-qc6r",
       "type": "article",
       "title": "Bird Extispicy and Everyday Life: New Evidence from Bakr Awa",
