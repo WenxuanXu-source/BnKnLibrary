@@ -260,7 +260,15 @@
       "archiveId": "",
       "archiveUrl": "",
       "coverUrl": "",
-      "comments": [],
+      "comments": [
+        {
+          "id": "cmt-mxibdzej-zr4a",
+          "author": "Wenxuan Xu",
+          "body": "古美索不達米亞的日常生活中的占卜，很有意思，應該讀一下。相鄰的幾篇文章，都如此。",
+          "createdAt": "2026-12-11T01:35:46.555Z",
+          "updatedAt": "2026-12-11T01:35:46.555Z"
+        }
+      ],
       "museion": {
         "published": false,
         "bookId": "",
@@ -269,7 +277,7 @@
       },
       "sourceFile": "BnKnNews 存目",
       "createdAt": "2026-12-11T01:34:04.279Z",
-      "updatedAt": "2026-12-11T01:34:04.566Z"
+      "updatedAt": "2026-12-11T01:35:46.555Z"
     },
     {
       "id": "cite-mxibb8bq-eqwt",
