@@ -227,6 +227,47 @@
   ],
   "citations": [
     {
+      "id": "cite-mxib7jj3-iyl1",
+      "type": "article",
+      "title": "Frontmatter",
+      "subtitle": "",
+      "authors": [],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "Walter de Gruyter GmbH",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Altorientalische Forschungen",
+      "volume": "53",
+      "issue": "2",
+      "pages": "I-IV",
+      "doi": "10.1515/aofo-2026-frontmatter2",
+      "url": "https://doi.org/10.1515/aofo-2026-frontmatter2",
+      "abstract": "",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-11T01:30:46.047Z",
+      "updatedAt": "2026-12-11T01:30:46.332Z"
+    },
+    {
       "id": "cite-mxib71hs-g3su",
       "type": "article",
       "title": "New insights from geosciences methodological approaches in archaeology",
