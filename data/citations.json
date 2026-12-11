@@ -227,6 +227,49 @@
   ],
   "citations": [
     {
+      "id": "cite-mxiawro6-ic5a",
+      "type": "article",
+      "title": "RESTORING A HOMERIC QUOTATION TO THE POETICS VIA THE ARABIC ARISTOTLE",
+      "subtitle": "",
+      "authors": [
+        "Erynn Kim"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "Cambridge University Press (CUP)",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "The Classical Quarterly",
+      "volume": "",
+      "issue": "",
+      "pages": "1-8",
+      "doi": "10.1017/s0009838826101773",
+      "url": "https://doi.org/10.1017/s0009838826101773",
+      "abstract": "Abstract This article aims to elucidate the oblique insight that the Arabic translation can offer on Aristotle. In the case of Poetics 1461a29–30, the Arabic evidence supports a variant rightly disregarded as corrupt by modern editors. The Arabic rendering of the erroneous variant, however, simultaneously misquotes the Homeric verse and syntactically acknowledges its status as a direct quotation, a status neglected by modern critical editions of the Poetics. Surveying the Aristotelian evidence in light of the Arabic translation reveals the need for an analytical approach to Aristotle that fully takes into account the testimonies of the witnesses even when—or rather, especially when—they disagree.",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-11T01:22:23.382Z",
+      "updatedAt": "2026-12-11T01:22:23.489Z"
+    },
+    {
       "id": "cite-mxiaw3w9-pba8",
       "type": "article",
       "title": "SHORT CONSIDERATIONS ON LENGTHENED NAMES: ARISTOTLE, POETICS 21, 1458A3–4",
