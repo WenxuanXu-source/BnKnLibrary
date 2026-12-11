@@ -258,7 +258,15 @@
       "archiveId": "",
       "archiveUrl": "",
       "coverUrl": "",
-      "comments": [],
+      "comments": [
+        {
+          "id": "cmt-mxib0pm6-pu6x",
+          "author": "Wenxuan Xu",
+          "body": "達芙妮、克洛伊的愛情故事中，「森林」的希臘語詞在哲學中具有其他引申義，或許也帶來了對於前者的隱義的解釋向度。",
+          "createdAt": "2026-12-11T01:25:27.342Z",
+          "updatedAt": "2026-12-11T01:25:27.342Z"
+        }
+      ],
       "museion": {
         "published": false,
         "bookId": "",
@@ -267,7 +275,7 @@
       },
       "sourceFile": "BnKnNews 存目",
       "createdAt": "2026-12-11T01:23:56.702Z",
-      "updatedAt": "2026-12-11T01:23:56.977Z"
+      "updatedAt": "2026-12-11T01:25:27.342Z"
     },
     {
       "id": "cite-mxiaxcyv-er6t",
