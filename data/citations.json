@@ -258,7 +258,15 @@
       "archiveId": "",
       "archiveUrl": "",
       "coverUrl": "",
-      "comments": [],
+      "comments": [
+        {
+          "id": "cmt-mxibgr28-8e93",
+          "author": "Wenxuan Xu",
+          "body": "羅馬的反帝國主義的寫作，有一點為時而作的意思。不知道寫的怎樣，可以看一看。",
+          "createdAt": "2026-12-11T01:37:55.712Z",
+          "updatedAt": "2026-12-11T01:37:55.712Z"
+        }
+      ],
       "museion": {
         "published": false,
         "bookId": "",
@@ -267,7 +275,7 @@
       },
       "sourceFile": "BnKnNews 存目",
       "createdAt": "2026-12-11T01:36:53.286Z",
-      "updatedAt": "2026-12-11T01:36:53.395Z"
+      "updatedAt": "2026-12-11T01:37:55.712Z"
     },
     {
       "id": "cite-mxibehkq-vnjx",
