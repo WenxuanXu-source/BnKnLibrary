@@ -258,7 +258,15 @@
       "archiveId": "",
       "archiveUrl": "",
       "coverUrl": "",
-      "comments": [],
+      "comments": [
+        {
+          "id": "cmt-mxmy0pxf-3r3b",
+          "author": "Wenxuan Xu",
+          "body": "這個很有意思，應該讀一下。",
+          "createdAt": "2026-12-14T07:20:23.619Z",
+          "updatedAt": "2026-12-14T07:20:23.619Z"
+        }
+      ],
       "museion": {
         "published": false,
         "bookId": "",
@@ -267,7 +275,7 @@
       },
       "sourceFile": "BnKnNews 存目",
       "createdAt": "2026-12-14T07:20:04.933Z",
-      "updatedAt": "2026-12-14T07:20:05.040Z"
+      "updatedAt": "2026-12-14T07:20:23.619Z"
     },
     {
       "id": "cite-mxmy02g6-594y",
