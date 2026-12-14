@@ -227,6 +227,49 @@
   ],
   "citations": [
     {
+      "id": "cite-mxmxzmwn-2kfs",
+      "type": "article",
+      "title": "Ovid and Plato: Disturbing Realities",
+      "subtitle": "",
+      "authors": [
+        "Gareth Williams"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "University of Chicago Press",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Classical Philology",
+      "volume": "121",
+      "issue": "3",
+      "pages": "442-445",
+      "doi": "10.1086/741314",
+      "url": "https://doi.org/10.1086/741314",
+      "abstract": "",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-14T07:19:33.047Z",
+      "updatedAt": "2026-12-14T07:19:33.152Z"
+    },
+    {
       "id": "cite-mxmxz6xe-1l3e",
       "type": "article",
       "title": "Relief in Greek, Roman, and Late Antique Art",
