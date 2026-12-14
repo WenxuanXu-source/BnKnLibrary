@@ -259,7 +259,15 @@
       "archiveId": "",
       "archiveUrl": "",
       "coverUrl": "",
-      "comments": [],
+      "comments": [
+        {
+          "id": "cmt-mxmy5xka-1jbc",
+          "author": "Wenxuan Xu",
+          "body": "歐洲鐵器時代緣起和冶鐵業的傳入的研究，值得一讀。",
+          "createdAt": "2026-12-14T07:24:26.794Z",
+          "updatedAt": "2026-12-14T07:24:26.794Z"
+        }
+      ],
       "museion": {
         "published": false,
         "bookId": "",
@@ -268,7 +276,7 @@
       },
       "sourceFile": "BnKnNews 存目",
       "createdAt": "2026-12-14T07:23:56.311Z",
-      "updatedAt": "2026-12-14T07:23:56.613Z"
+      "updatedAt": "2026-12-14T07:24:26.794Z"
     },
     {
       "id": "cite-mxmy4ycc-j5w8",
