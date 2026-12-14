@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "categories": [
     {
       "id": "shelf-01",
@@ -226,6 +226,49 @@
     }
   ],
   "citations": [
+    {
+      "id": "cite-mxmxwhbe-w473",
+      "type": "article",
+      "title": "La philosophie est-elle coupable de publicité mensongère ? Sénèque et les paradoxes stoïciens",
+      "subtitle": "",
+      "authors": [
+        "Florent Girandier"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "Walter de Gruyter GmbH",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Mnemosyne",
+      "volume": "79",
+      "issue": "5",
+      "pages": "804-829",
+      "doi": "10.1163/1568525x-bja10384",
+      "url": "https://doi.org/10.1163/1568525x-bja10384",
+      "abstract": "Abstract This article studies the theme of false advertising in Seneca’s philosophy. It first explores how and why Seneca used this theme in polemics against the Epicureans. The article then argues that he redirected against his opponents a criticism frequently leveled at the Stoics themselves, particularly regarding their use of paradoxes about the ideal sage, but that Seneca’s employment of Stoic paradoxes risked replicating the very issues he exposed in Epicurean discourse. Finally, the article investigates how Seneca addressed the accusation of false advertising, contending that he develops a distinctive approach to his use of the Stoic paradoxes, which he considers both non-deceptive and valuable for moral progress.",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-14T07:17:05.834Z",
+      "updatedAt": "2026-12-14T07:17:06.155Z"
+    },
     {
       "id": "cite-mxiw4p1q-1z4b",
       "type": "article",
