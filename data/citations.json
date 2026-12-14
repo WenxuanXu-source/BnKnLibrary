@@ -227,6 +227,49 @@
   ],
   "citations": [
     {
+      "id": "cite-mxmy0bid-uyk0",
+      "type": "article",
+      "title": "Myth and History in Ancient Persia: The Achaemenids in the Iranian Tradition",
+      "subtitle": "",
+      "authors": [
+        "Ryan Boehm"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "University of Chicago Press",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Classical Philology",
+      "volume": "121",
+      "issue": "3",
+      "pages": "438-442",
+      "doi": "10.1086/741468",
+      "url": "https://doi.org/10.1086/741468",
+      "abstract": "",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-14T07:20:04.933Z",
+      "updatedAt": "2026-12-14T07:20:05.040Z"
+    },
+    {
       "id": "cite-mxmy02g6-594y",
       "type": "article",
       "title": "On “Natural” (ΦΥΣΙΚΟΝ) in the Nicomachean Ethics",
