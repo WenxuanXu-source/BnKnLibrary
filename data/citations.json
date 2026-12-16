@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "categories": [
     {
       "id": "shelf-01",
@@ -226,6 +226,49 @@
     }
   ],
   "citations": [
+    {
+      "id": "cite-mxpdtfds-lshf",
+      "type": "article",
+      "title": "Dao , Taiji , and Shen in Han Kangbo’s Commentaries to the Book of Changes",
+      "subtitle": "",
+      "authors": [
+        "Raphaël Van Daele"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "Informa UK Limited",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Monumenta Serica",
+      "volume": "74",
+      "issue": "1",
+      "pages": "1-26",
+      "doi": "10.1080/02549948.2026.2652772",
+      "url": "https://doi.org/10.1080/02549948.2026.2652772",
+      "abstract": "",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-16T00:18:09.568Z",
+      "updatedAt": "2026-12-16T00:18:09.878Z"
+    },
     {
       "id": "cite-mxmy6t8b-55lk",
       "type": "article",
