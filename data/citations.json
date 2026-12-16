@@ -227,6 +227,49 @@
   ],
   "citations": [
     {
+      "id": "cite-mxpdtnep-ignz",
+      "type": "article",
+      "title": "Chinesische Ästhetik im 20. Jahrhundert: Das Schöne und die Frage nach der Identität",
+      "subtitle": "",
+      "authors": [
+        "Thomas Zimmer"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "Informa UK Limited",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "Monumenta Serica",
+      "volume": "74",
+      "issue": "1",
+      "pages": "286-290",
+      "doi": "10.1080/02549948.2026.2652804",
+      "url": "https://doi.org/10.1080/02549948.2026.2652804",
+      "abstract": "",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-16T00:18:19.969Z",
+      "updatedAt": "2026-12-16T00:18:20.273Z"
+    },
+    {
       "id": "cite-mxpdtfds-lshf",
       "type": "article",
       "title": "Dao , Taiji , and Shen in Han Kangbo’s Commentaries to the Book of Changes",
