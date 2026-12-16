@@ -259,7 +259,15 @@
       "archiveId": "",
       "archiveUrl": "",
       "coverUrl": "",
-      "comments": [],
+      "comments": [
+        {
+          "id": "cmt-mxpfn6q5-cwgv",
+          "author": "Wenxuan Xu",
+          "body": "《亞述王表》是新亞述歷史的基礎，提供了一直到Shalmaneser五世的記載。作者據此考察了一些發現的新的亞述王，一共有三個，認為他們統治時間較短，或與王表上顯示的對應諸王共時存在。它們是阿舒爾丹三世時期的Tiglath-pileser，一個反叛軍的王。第二個是Shalmaneser，他被認為是Aššur-nārārī五世的繼任者，但很快被Tiglath-pileser三世奪取權力，前後統治不到一年。第三個更早，是Aššur-uballiṭ，被Adad-nārārī二世於912 BCE篡位。",
+          "createdAt": "2026-12-16T01:09:17.645Z",
+          "updatedAt": "2026-12-16T01:09:17.645Z"
+        }
+      ],
       "museion": {
         "published": false,
         "bookId": "",
@@ -268,7 +276,7 @@
       },
       "sourceFile": "BnKnNews 存目",
       "createdAt": "2026-12-16T00:33:14.345Z",
-      "updatedAt": "2026-12-16T00:33:14.705Z"
+      "updatedAt": "2026-12-16T01:09:17.645Z"
     },
     {
       "id": "cite-mxpdtnep-ignz",
