@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-17",
+  "updated": "2026-12-27",
   "categories": [
     {
       "id": "shelf-01",
@@ -226,6 +226,49 @@
     }
   ],
   "citations": [
+    {
+      "id": "cite-my5qf1l1-kjxm",
+      "type": "article",
+      "title": "Questionner l'habitat urbain en Mésopotamie du nord à l'âge du Fer: Une approche multidisciplinaire à Khorsabad",
+      "subtitle": "",
+      "authors": [
+        "Herr Jean-Jacques"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "HAL — assyriologie",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "",
+      "url": "https://shs.hal.science/halshs-05922969v1",
+      "abstract": "",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2026-12-27T10:55:12.325Z",
+      "updatedAt": "2026-12-27T10:55:12.325Z"
+    },
     {
       "id": "cite-mxr0pzrg-le7d",
       "type": "article",
