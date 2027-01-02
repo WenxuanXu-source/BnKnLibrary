@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-27",
+  "updated": "2027-01-02",
   "categories": [
     {
       "id": "shelf-01",
@@ -226,6 +226,50 @@
     }
   ],
   "citations": [
+    {
+      "id": "cite-mye01ymg-bcl2",
+      "type": "book",
+      "title": "The Oxford Handbook of Greek and Latin Textual Criticism",
+      "subtitle": "",
+      "authors": [
+        "Wolfgang David Cirilo de Melo",
+        "Scott Scullion"
+      ],
+      "editors": [],
+      "translators": [],
+      "year": "2026",
+      "publisher": "Oxford University PressOxford",
+      "place": "",
+      "edition": "",
+      "isbn": "",
+      "journal": "",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "10.1093/9780191841392.001.0001",
+      "url": "https://doi.org/10.1093/9780191841392.001.0001",
+      "abstract": "The original, ‘autograph’ texts of the writers of ancient Greek and Roman literature are long lost, and the texts presented in modern ‘critical editions’ such as those of the Oxford Classical Texts, Teubner, or Budé series, although they draw on painstaking scholarship carried out over many centuries, are far less certain than those of most modern literature. Ancient texts were transmitted by being copied and recopied by hand, and in the process both accidental errors and deliberate alterations accumulated, often leaving the text in a very ‘corrupted’ condition in the earliest copies from which modern editors have to work, which are typically more than a millennium removed from the originals. Textual criticism is the discipline that examines whatever ‘witnesses’ to an ancient text are available and tries to identify errors in its transmission and, so far as possible, establish its…",
+      "keywords": [],
+      "language": "en",
+      "notes": "",
+      "collection": "",
+      "categories": [
+        "inbox"
+      ],
+      "archiveId": "",
+      "archiveUrl": "",
+      "coverUrl": "",
+      "comments": [],
+      "museion": {
+        "published": false,
+        "bookId": "",
+        "shelfId": "",
+        "position": 0
+      },
+      "sourceFile": "BnKnNews 存目",
+      "createdAt": "2027-01-02T05:47:07.528Z",
+      "updatedAt": "2027-01-02T05:47:07.925Z"
+    },
     {
       "id": "cite-my5qf1l1-kjxm",
       "type": "article",
